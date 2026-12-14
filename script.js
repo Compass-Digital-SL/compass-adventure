@@ -73,6 +73,8 @@ function updateHud() {
     readOut.hr.textContent = Math.round(r.hr);
     if (tapeAlt) tapeAlt.textContent = Math.round(r.alt);
   }
+  const reader = document.getElementById('card-reader');
+  if (reader) root.classList.toggle('past-story', scrollY > docTop(reader) - innerHeight * 0.75);
   // sample timecode: the page is a 42-minute day of footage
   const max = Math.max(1, document.documentElement.scrollHeight - innerHeight);
   const secs = Math.round((scrollY / max) * 42 * 60);

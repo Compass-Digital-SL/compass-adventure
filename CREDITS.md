@@ -8,7 +8,7 @@ HARDPOINT is a fictional adventure-day brand made by Compass Digital as a portfo
 | --- | --- | --- | --- |
 | Hero, og:image | Logan Weaver | photo-1761026532885-c70637807881 | https://unsplash.com/photos/man-on-zipline-platform-overlooking-a-valley-_JCeXkqEjTQ |
 | Clip 01 Launch | Roger Ce | photo-1693878658414-42bed08fc192 | https://unsplash.com/photos/a-man-riding-a-zip-line-over-a-lush-green-forest-MfvSYKy6Fls |
-| Clip 02 Abseil | Jon Hieb | photo-1547233528-08a0fabc00dd | https://unsplash.com/photos/man-rappelling-down-waterfalls-JvyYJl3TFvo |
+| Clip 02 Abseil | Corentin Largeron | photo-1762717564665-234cd54392df | https://unsplash.com/photos/person-rappelling-down-a-tall-waterfall-surrounded-by-greenery-x1CauB4SEqM |
 | Clip 03 Rapid | Michael Clair | photo-1760904652241-36ad6b4e752f | https://unsplash.com/photos/people-white-water-rafting-down-a-rocky-river-9pHSWcLtRdQ |
 | Clip 04 Canopy | orva studio | photo-1562490654-131366a15276 | https://unsplash.com/photos/woman-walking-on-hanging-bridge-Y5biRJCR-Q4 |
 | Clip 05 Fire | Skyler Anderson | photo-1661758211116-388aae0197f0 | https://unsplash.com/photos/a-group-of-people-sitting-around-a-fire-at-night-Ohm0qFCyxs0 |

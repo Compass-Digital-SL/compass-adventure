@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HARDPOINT adventure days, a Compass Digital concept</title>
+<meta name="description" content="Zipline, abseil, river rapid and canopy walk, told through one helmet camera. HARDPOINT is a fictional adventure brand built as a Compass Digital portfolio concept.">
+<link rel="canonical" href="https://compass-adventure.vercel.app/">
+<meta name="theme-color" content="#1C2326">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://compass-adventure.vercel.app/">
+<meta property="og:title" content="HARDPOINT adventure days, a Compass Digital concept">
+<meta property="og:description" content="Ride one line through a hill-country valley from a helmet camera: zipline, abseil, rapid, canopy bridge and the fire. A fictional brand by Compass Digital.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1761026532885-c70637807881?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bungee-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", "name": "HARDPOINT", "url": "https://compass-adventure.vercel.app/" },
+    { "@type": "Organization", "name": "HARDPOINT", "url": "https://compass-adventure.vercel.app/",
+      "description": "HARDPOINT is a fictional adventure-day brand, built by Compass Digital as a portfolio concept. It is not a real operator." }
+  ]
+}
+</script>
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script type="module" src="script.js?v=1"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="world" aria-hidden="true">
+  <canvas id="scene" class="world__canvas"></canvas>
+  <div class="visor">
+    <span class="visor__corner visor__corner--tl"></span><span class="visor__corner visor__corner--tr"></span>
+    <span class="visor__corner visor__corner--bl"></span><span class="visor__corner visor__corner--br"></span>
+    <div class="visor__horizon"><span></span><span></span><span></span></div>
+  </div>
+</div>
+
+<header class="hud-top">
+  <a class="brand" href="#top" translate="no" aria-label="HARDPOINT, back to the top">HARD<span>POINT</span></a>
+  <p class="rec" aria-hidden="true"><span class="rec__dot"></span>REC <span class="rec__time" data-timecode>00:00:00</span> <span class="rec__clip" data-clipno>Clip 00</span></p>
+  <a class="hud-cta" href="#card">Plan your day</a>
+</header>
+
+<aside class="telemetry" aria-label="Sample helmet readouts">
+  <dl>
+    <div><dt>SPD</dt><dd><span data-read="spd">0</span><small>km/h</small></dd></div>
+    <div><dt>ALT</dt><dd><span data-read="alt">612</span><small>m</small></dd></div>
+    <div><dt>HR</dt><dd><span data-read="hr">96</span><small>bpm</small></dd></div>
+  </dl>
+  <p>Sample readouts, not measurements</p>
+</aside>
+
+<nav class="tape" aria-label="Page sections">
+  <p class="tape__caret" aria-hidden="true"><span data-tape-alt>612</span> m</p>
+  <div class="tape__window">
+    <ol class="tape__strip">
+      <li><a href="#top" data-tape="0">Helmet on</a></li>
+      <li><a href="#clip-1" data-tape="1">Launch</a></li>
+      <li><a href="#clip-2" data-tape="2">Abseil</a></li>
+      <li><a href="#clip-3" data-tape="3">Rapid</a></li>
+      <li><a href="#clip-4" data-tape="4">Canopy</a></li>
+      <li><a href="#clip-5" data-tape="5">Fire</a></li>
+      <li><a href="#card-reader" data-tape="6">Footage</a></li>
+      <li><a href="#card" data-tape="7">Day card</a></li>
+      <li><a href="#contact" data-tape="8">Contact</a></li>
+    </ol>
+  </div>
+</nav>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title" data-read-spd="0" data-read-alt="612" data-read-hr="96">
+    <img class="hero__still" src="https://images.unsplash.com/photo-1761026532885-c70637807881?auto=format&amp;fit=crop&amp;w=1600&amp;h=1067&amp;q=70"
+      srcset="https://images.unsplash.com/photo-1761026532885-c70637807881?auto=format&amp;fit=crop&amp;w=800&amp;h=533&amp;q=70 800w, https://images.unsplash.com/photo-1761026532885-c70637807881?auto=format&amp;fit=crop&amp;w=1600&amp;h=1067&amp;q=70 1600w"
+      sizes="100vw" width="1600" height="1067" fetchpriority="high"
+      alt="A rider standing on a zipline launch platform above a forested valley">
+    <div class="hero__copy wrap">
+      <p class="slate"><span>Clip 00</span> Helmet on, top platform</p>
+      <h1 id="hero-title">Adventure days in the hill country, seen from your helmet</h1>
+      <p class="lead">Zipline, abseil, river rapid and a canopy rope bridge, strung on one line and filmed in first person. Scroll to ride the footage.</p>
+      <div class="hero__actions">
+        <a class="btn btn--red" href="#card">Plan your day</a>
+        <a class="btn btn--ghost" href="#clip-1">Ride the line</a>
+      </div>
+      <p class="concept"><span translate="no">HARDPOINT</span> is a fictional brand, built by Compass Digital as a portfolio concept.</p>
+    </div>
+    <p class="hero__drag" aria-hidden="true">Move your pointer to look around</p>
+  </section>
+
+  <section class="story" id="story" aria-labelledby="story-title">
+    <h2 id="story-title" class="sr-only">The day, clip by clip</h2>
+
+    <article class="clip" id="clip-1" aria-labelledby="clip-1-title" data-read-spd="52" data-read-alt="540" data-read-hr="132">
+      <img class="clip__photo" loading="lazy" width="1600" height="1067"
+        src="https://images.unsplash.com/photo-1693878658414-42bed08fc192?auto=format&amp;fit=crop&amp;w=1600&amp;h=1067&amp;q=70"
+        srcset="https://images.unsplash.com/photo-1693878658414-42bed08fc192?auto=format&amp;fit=crop&amp;w=800&amp;h=533&amp;q=70 800w, https://images.unsplash.com/photo-1693878658414-42bed08fc192?auto=format&amp;fit=crop&amp;w=1600&amp;h=1067&amp;q=70 1600w"
+        sizes="100vw" alt="A rider on a zipline above a green forest canopy">
+      <div class="clip__card">
+        <p class="slate"><span>Clip 01</span> Launch</p>
+        <h3 id="clip-1-title">Clip in and step off the top platform</h3>
+        <p>Harness on, trolley rolled onto the cable, boots at the edge. One step and the platform is behind you, the valley opens under your feet and the wind takes over the helmet mic.</p>
+      </div>
+    </article>
+
+    <article class="clip" id="clip-2" aria-labelledby="clip-2-title" data-read-spd="3" data-read-alt="285" data-read-hr="121">
+      <img class="clip__photo" loading="lazy" width="1600" height="1067"
+        src="https://images.unsplash.com/photo-1547233528-08a0fabc00dd?auto=format&amp;fit=crop&amp;w=1600&amp;h=1067&amp;q=70"
+        srcset="https://images.unsplash.com/photo-1547233528-08a0fabc00dd?auto=format&amp;fit=crop&amp;w=800&amp;h=533&amp;q=70 800w, https://images.unsplash.com/photo-1547233528-08a0fabc00dd?auto=format&amp;fit=crop&amp;w=1600&amp;h=1067&amp;q=70 1600w"
+        sizes="100vw" alt="A climber abseiling down a rock face beside a waterfall">
+      <div class="clip__card">
+        <p class="slate"><span>Clip 02</span> Abseil</p>
+        <h3 id="clip-2-title">Walk backwards down the rock beside the falls</h3>
+        <p>The zipline drops you on a ledge. From there the red rope is the only way down: lean out, feet flat on the wall, rope feeding through your hands while the waterfall drowns out everything else.</p>
+      </div>
+    </article>
+
+    <article class="clip" id="clip-3" aria-labelledby="clip-3-title" data-read-spd="16" data-read-alt="190" data-read-hr="144">
+      <img class="clip__photo" loading="lazy" width="1600" height="1067"
+        src="https://images.unsplash.com/photo-1760904652241-36ad6b4e752f?auto=format&amp;fit=crop&amp;w=1600&amp;h=1067&amp;q=70"
+        srcset="https://images.unsplash.com/photo-1760904652241-36ad6b4e752f?auto=format&amp;fit=crop&amp;w=800&amp;h=533&amp;q=70 800w, https://images.unsplash.com/photo-1760904652241-36ad6b4e752f?auto=format&amp;fit=crop&amp;w=1600&amp;h=1067&amp;q=70 1600w"
+        sizes="100vw" alt="A raft crew paddling through white water on a rocky river">
+      <div class="clip__card">
+        <p class="slate"><span>Clip 03</span> Rapid</p>
+        <h3 id="clip-3-title">Take the rapid with a full raft</h3>
+        <p>Six paddles and one call from the back of the boat. The river at the foot of the falls is loud enough that the helmet only picks up shouting, and the lens is wet for the rest of the clip.</p>
+      </div>
+    </article>
+
+    <article class="clip" id="clip-4" aria-labelledby="clip-4-title" data-read-spd="2" data-read-alt="214" data-read-hr="108">
+      <img class="clip__photo" loading="lazy" width="1600" height="1067"
+        src="https://images.unsplash.com/photo-1562490654-131366a15276?auto=format&amp;fit=crop&amp;w=1600&amp;h=1067&amp;q=70"
+        srcset="https://images.unsplash.com/photo-1562490654-131366a15276?auto=format&amp;fit=crop&amp;w=800&amp;h=533&amp;q=70 800w, https://images.unsplash.com/photo-1562490654-131366a15276?auto=format&amp;fit=crop&amp;w=1600&amp;h=1067&amp;q=70 1600w"
+        sizes="100vw" alt="A walker crossing a hanging bridge between tall trees">
+      <div class="clip__card">
+        <p class="slate"><span>Clip 04</span> Canopy</p>
+        <h3 id="clip-4-title">Cross the canopy on a rope bridge</h3>
+        <p>Up the platform tower and out onto planks at tree-top height. The bridge sways with every step. Look down once for the footage, then look ahead to the far platform.</p>
+      </div>
+    </article>
+
+    <article class="clip" id="clip-5" aria-labelledby="clip-5-title" data-read-spd="0" data-read-alt="196" data-read-hr="78">
+      <img class="clip__photo" loading="lazy" width="1600" height="1067"
+        src="https://images.unsplash.com/photo-1661758211116-388aae0197f0?auto=format&amp;fit=crop&amp;w=1600&amp;h=1067&amp;q=70"
+        srcset="https://images.unsplash.com/photo-1661758211116-388aae0197f0?auto=format&amp;fit=crop&amp;w=800&amp;h=533&amp;q=70 800w, https://images.unsplash.com/photo-1661758211116-388aae0197f0?auto=format&amp;fit=crop&amp;w=1600&amp;h=1067&amp;q=70 1600w"
+        sizes="100vw" alt="A group sitting round a campfire at night">
+      <div class="clip__card">
+        <p class="slate"><span>Clip 05</span> Fire</p>
+        <h3 id="clip-5-title">Stop recording by the fire</h3>
+        <p>Helmets off, boots drying, the day played back on one screen. Everyone has a clip they want to see again, and somebody always asks to go round once more.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="reader" id="card-reader" aria-labelledby="reader-title" data-read-spd="0" data-read-alt="196" data-read-hr="74">
+    <div class="wrap">
+      <div class="reader__head">
+        <h2 id="reader-title">The memory card, after a day on the line</h2>
+        <p>Open a file to see it full screen. These are stock photos from Unsplash standing in as sample footage. They are not <span translate="no">HARDPOINT</span>’s guests, guides or sites.</p>
+      </div>
+      <ul class="files" role="list" data-sample>
+        <li><button class="file" type="button" data-full="https://images.unsplash.com/photo-1648853070657-6d58398bee93?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" data-name="HPT_0112.JPG"><img loading="lazy" width="600" height="400" src="https://images.unsplash.com/photo-1648853070657-6d58398bee93?auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=65" alt="A rider flying along a zip line in open air"><span>HPT_0112.JPG</span></button></li>
+        <li><button class="file" type="button" data-full="https://images.unsplash.com/photo-1759255978816-487d8dffe643?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" data-name="HPT_0131.JPG"><img loading="lazy" width="600" height="400" src="https://images.unsplash.com/photo-1759255978816-487d8dffe643?auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=65" alt="A zipline rider over powerful white water"><span>HPT_0131.JPG</span></button></li>
+        <li><button class="file" type="button" data-full="https://images.unsplash.com/photo-1621752028655-de9c96ba8967?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" data-name="HPT_0174.JPG"><img loading="lazy" width="600" height="400" src="https://images.unsplash.com/photo-1621752028655-de9c96ba8967?auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=65" alt="A climber in a red helmet on a grey rock face"><span>HPT_0174.JPG</span></button></li>
+        <li><button class="file" type="button" data-full="https://images.unsplash.com/photo-1760904591523-b70b6bceeb1e?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" data-name="HPT_0208.JPG"><img loading="lazy" width="600" height="400" src="https://images.unsplash.com/photo-1760904591523-b70b6bceeb1e?auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=65" alt="A raft group taking a wave on a fast river"><span>HPT_0208.JPG</span></button></li>
+        <li><button class="file" type="button" data-full="https://images.unsplash.com/photo-1787584059085-68c047adde83?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" data-name="HPT_0219.JPG"><img loading="lazy" width="600" height="400" src="https://images.unsplash.com/photo-1787584059085-68c047adde83?auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=65" alt="A blue raft on a clear green river seen from above"><span>HPT_0219.JPG</span></button></li>
+        <li><button class="file" type="button" data-full="https://images.unsplash.com/photo-1647215480241-b150d74c75c0?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" data-name="HPT_0265.JPG"><img loading="lazy" width="600" height="400" src="https://images.unsplash.com/photo-1647215480241-b150d74c75c0?auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=65" alt="A group crossing a suspension bridge in forest"><span>HPT_0265.JPG</span></button></li>
+        <li><button class="file" type="button" data-full="https://images.unsplash.com/photo-1663788921437-98bcb1e89d22?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" data-name="HPT_0270.JPG"><img loading="lazy" width="600" height="400" src="https://images.unsplash.com/photo-1663788921437-98bcb1e89d22?auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=65" alt="A walker on a wooden bridge in the trees"><span>HPT_0270.JPG</span></button></li>
+        <li><button class="file" type="button" data-full="https://images.unsplash.com/photo-1699811250840-ccdc93e869f0?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" data-name="HPT_0301.JPG"><img loading="lazy" width="600" height="400" src="https://images.unsplash.com/photo-1699811250840-ccdc93e869f0?auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=65" alt="Friends sitting round a campfire after dark"><span>HPT_0301.JPG</span></button></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cardsec" id="card" aria-labelledby="card-title" data-read-spd="0" data-read-alt="196" data-read-hr="72">
+    <div class="wrap cardsec__wrap">
+      <div class="cardsec__intro">
+        <h2 id="card-title">Punch your day card</h2>
+        <p>Punch the activities, group size and day you want, then add a name and a number. The card goes to Compass Digital on WhatsApp or email as a request. Nothing is booked, held or paid here.</p>
+        <p class="note" data-sample>Activities, start times and group sizes on this card are sample options for a concept brand.</p>
+      </div>
+
+      <form class="punch" id="punch" novalidate>
+        <div class="punch__edge" aria-hidden="true"><span translate="no">HARDPOINT</span> day card · No. <span data-cardno>0417</span></div>
+
+        <fieldset class="row">
+          <legend>Activities <small>punch any</small></legend>
+          <div class="holes">
+            <label class="hole"><input type="checkbox" name="act" value="Zipline"><span class="hole__punch" aria-hidden="true"></span><span class="hole__label">Zipline</span></label>
+            <label class="hole"><input type="checkbox" name="act" value="Abseil"><span class="hole__punch" aria-hidden="true"></span><span class="hole__label">Abseil</span></label>
+            <label class="hole"><input type="checkbox" name="act" value="River rapid"><span class="hole__punch" aria-hidden="true"></span><span class="hole__label">River rapid</span></label>
+            <label class="hole"><input type="checkbox" name="act" value="Canopy walk"><span class="hole__punch" aria-hidden="true"></span><span class="hole__label">Canopy walk</span></label>
+            <label class="hole"><input type="checkbox" name="act" value="Fireside supper"><span class="hole__punch" aria-hidden="true"></span><span class="hole__label">Fireside supper</span></label>
+          </div>
+          <p class="row__err" id="err-act" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="row">
+          <legend>Riders <small>punch one</small></legend>
+          <div class="holes holes--num" data-riders></div>
+          <p class="row__err" id="err-riders" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="row">
+          <legend>Day <small>punch one</small></legend>
+          <div class="holes holes--days" data-days>
+            <label class="field field--inline">Preferred day<input type="date" name="day"></label>
+          </div>
+          <p class="row__err" id="err-day" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="row">
+          <legend>Start <small>punch one</small></legend>
+          <div class="holes">
+            <label class="hole"><input type="radio" name="start" value="Early start"><span class="hole__punch" aria-hidden="true"></span><span class="hole__label">Early</span></label>
+            <label class="hole"><input type="radio" name="start" value="Late morning"><span class="hole__punch" aria-hidden="true"></span><span class="hole__label">Late morning</span></label>
+            <label class="hole"><input type="radio" name="start" value="Afternoon"><span class="hole__punch" aria-hidden="true"></span><span class="hole__label">Afternoon</span></label>
+          </div>
+        </fieldset>
+
+        <div class="punch__strip">
+          <label class="field">Name<input name="name" type="text" autocomplete="name" placeholder="Who is leading the group…" required></label>
+          <label class="field">WhatsApp number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+94 7X XXX XXXX…" required></label>
+          <label class="field">Email <small>optional</small><input name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com…"></label>
+          <label class="field field--wide">Anything we should know <small>optional</small><textarea name="note" rows="2" placeholder="First time on a rope, a birthday, a school group…"></textarea></label>
+        </div>
+        <p class="row__err" id="err-contact" aria-live="polite"></p>
+
+        <div class="punch__foot">
+          <button class="btn btn--red" type="submit">Punch and print the card</button>
+          <p>Request only. Compass Digital replies to confirm what is possible.</p>
+        </div>
+      </form>
+
+      <div class="ticket" id="ticket" hidden tabindex="-1" aria-live="polite">
+        <div class="ticket__body">
+          <p class="ticket__head"><span translate="no">HARDPOINT</span> day card · request, not confirmed</p>
+          <dl class="ticket__list" data-ticket></dl>
+        </div>
+        <div class="ticket__actions">
+          <a class="btn btn--red" data-send-wa href="#">Send on WhatsApp</a>
+          <a class="btn btn--ghost" data-send-mail href="#">Send by email</a>
+          <button class="btn btn--text" type="button" data-edit>Change the card</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contact" aria-labelledby="foot-title" data-read-spd="0" data-read-alt="196" data-read-hr="70">
+  <div class="wrap foot__grid">
+    <div>
+      <h2 id="foot-title" class="foot__brand" translate="no">HARD<span>POINT</span></h2>
+      <p>A fictional adventure-day brand, designed and built by Compass Digital as a portfolio concept. It does not run activities. Ask Compass Digital about a site like this for your own business.</p>
+    </div>
+    <ul class="foot__contacts" role="list">
+      <li>WhatsApp <a data-config="whatsapp" href="#">to be added</a></li>
+      <li>Email <a data-config="email" href="#">to be added</a></li>
+      <li>Phone <a data-config="phone" href="#">to be added</a></li>
+      <li>Office <span data-config="address">to be added</span></li>
+    </ul>
+    <div class="foot__credits">
+      <p>Photos on Unsplash by Logan Weaver, Roger Ce, Jon Hieb, Michael Clair, orva studio, Skyler Anderson, Ty Downs, Ed Wingate, Nico Smit, Denis Mollaymeri, Joshua Duneebon, Megan O’Hanlon and Evan Wise. Stock photos stand in for sample footage. Fonts: Bungee and Hind.</p>
+      <p>Built by <a href="https://compassdigital.space">Compass Digital</a>.</p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-label="Footage viewer">
+  <div class="viewer__frame">
+    <img alt="" width="1600" height="1067">
+    <p class="viewer__name"></p>
+    <button class="viewer__close" type="button" aria-label="Close viewer">Close</button>
+  </div>
+</dialog>
+</body>
+</html>

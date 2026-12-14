@@ -1,0 +1,15 @@
+{
+  "name": "compass-adventure",
+  "private": true,
+  "version": "1.0.0",
+  "description": "HARDPOINT, a fictional adventure-day concept landing page by Compass Digital.",
+  "type": "module",
+  "scripts": {
+    "bundle": "esbuild src/scene.js --bundle --format=esm --minify --target=es2020 --outfile=assets/js/scene.bundle.js",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  }
+}
